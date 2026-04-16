@@ -1,7 +1,7 @@
 {
   "name": "viddocs-mcp",
   "version": "1.0.0",
-  "description": "MCP server for VidDocs — convert YouTube videos into structured documentation with AI",
+  "description": "MCP server for Dockable — convert YouTube videos into structured documentation with AI",
   "keywords": [
     "mcp",
     "viddocs",
@@ -11,7 +11,7 @@
     "video",
     "transcript"
   ],
-  "author": "VidDocs",
+  "author": "Dockable",
   "license": "MIT",
   "homepage": "https://videowiki.onrender.com",
   "type": "module",
