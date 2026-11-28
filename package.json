@@ -1,23 +1,23 @@
 {
-  "name": "viddocs-mcp",
-  "version": "1.0.0",
-  "description": "MCP server for VidDocs — convert YouTube videos into structured documentation with AI",
+  "name": "documean-mcp",
+  "version": "1.1.0",
+  "description": "MCP server for DocuMean — convert YouTube videos into structured documentation with AI",
   "keywords": [
     "mcp",
-    "viddocs",
+    "documean",
     "youtube",
     "documentation",
     "ai",
     "video",
     "transcript"
   ],
-  "author": "VidDocs",
+  "author": "DocuMean",
   "license": "MIT",
-  "homepage": "https://videowiki.onrender.com",
+  "homepage": "https://documean.com",
   "type": "module",
   "main": "dist/index.js",
   "bin": {
-    "viddocs-mcp": "dist/index.js"
+    "documean-mcp": "dist/index.js"
   },
   "scripts": {
     "build": "tsc",
