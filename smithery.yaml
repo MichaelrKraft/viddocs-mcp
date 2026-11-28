@@ -11,16 +11,16 @@ startCommand:
       openaiApiKey:
         type: string
         description: Your OpenAI API key (used for GPT-4o-mini summarization)
-      viddocsUrl:
+      documeanUrl:
         type: string
-        description: Override the VidDocs URL (optional, defaults to https://videowiki.onrender.com)
-        default: https://videowiki.onrender.com
+        description: Override the DocuMean URL (optional, defaults to https://documean.com)
+        default: https://documean.com
   commandFunction: |-
     (config) => ({
       command: "node",
       args: ["/path/to/viddocs-mcp/dist/index.js"],
       env: {
         OPENAI_API_KEY: config.openaiApiKey,
-        ...(config.viddocsUrl ? { VIDDOCS_URL: config.viddocsUrl } : {}),
+        ...(config.documeanUrl ? { DOCUMEAN_URL: config.documeanUrl } : {}),
       },
     })

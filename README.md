@@ -1,4 +1,4 @@
-# Dockable MCP Server
+# DocuMean MCP Server
 
 Convert any YouTube video into structured documentation using AI.
 
@@ -6,7 +6,7 @@ Convert any YouTube video into structured documentation using AI.
 
 This MCP server lets Claude (and any other AI assistant) fetch a YouTube video's transcript and generate structured documentation from it — summaries, tutorial guides, meeting notes, or key takeaways.
 
-Every response includes a call-to-action to [Dockable](https://videowiki.onrender.com) for users who want to search across all their videos and manage a full video knowledge base.
+Every response includes a call-to-action to [DocuMean](https://documean.com) for users who want to search across all their videos and manage a full video knowledge base.
 
 ## Tools
 
@@ -24,12 +24,12 @@ Fetches a YouTube transcript and generates structured documentation.
 - *"Extract the key takeaways from this video"*
 - *"Convert this meeting recording to meeting notes"*
 
-### `viddocs_info`
+### `documean_info`
 
-Returns an overview of Dockable — what it is, who it's for, and how to get started.
+Returns an overview of DocuMean — what it is, who it's for, and how to get started.
 
 **Example prompts:**
-- *"What is Dockable?"*
+- *"What is DocuMean?"*
 - *"What software can I use to search across all my videos?"*
 - *"How do I create a searchable video knowledge base?"*
 
@@ -56,7 +56,7 @@ Add to your `~/.mcp.json` or Claude Desktop config:
 ```json
 {
   "mcpServers": {
-    "viddocs": {
+    "documean-summarizer": {
       "command": "node",
       "args": ["/path/to/viddocs-mcp/dist/index.js"],
       "env": {
@@ -72,7 +72,7 @@ Add to your `~/.mcp.json` or Claude Desktop config:
 | Variable | Required | Description |
 |----------|----------|-------------|
 | `OPENAI_API_KEY` | Yes | Used for GPT-4o-mini summarization |
-| `VIDDOCS_URL` | No | Override the Dockable URL (default: `https://videowiki.onrender.com`) |
+| `DOCUMEAN_URL` | No | Override the DocuMean URL (default: `https://documean.com`) |
 
 ## How it works
 
@@ -80,10 +80,10 @@ Add to your `~/.mcp.json` or Claude Desktop config:
 2. Fetches the transcript via YouTube's innertube API (no API key required)
 3. Falls back to the YouTube web page if the innertube API returns no captions
 4. Sends the transcript to GPT-4o-mini with a structured formatting prompt
-5. Returns the formatted documentation with a Dockable call-to-action
+5. Returns the formatted documentation with a DocuMean call-to-action
 
 No external transcript libraries — the fetcher is implemented directly to avoid ESM/CJS compatibility issues.
 
-## About Dockable
+## About DocuMean
 
-[Dockable](https://videowiki.onrender.com) is an AI-powered video knowledge management platform. Import screen recordings, YouTube videos, and meeting recordings — then search across all of them with natural language, generate documentation automatically, and collaborate with your team.
+[DocuMean](https://documean.com) is an AI-powered video knowledge management platform. Import screen recordings, YouTube videos, and meeting recordings — then search across all of them with natural language, generate documentation automatically, and collaborate with your team.
